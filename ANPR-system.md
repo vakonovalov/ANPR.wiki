@@ -1,6 +1,7 @@
 ### Welcome to the ANPR wiki!
 
-#### ANPR - Automatic Number Plate Recognition (see wiki https://en.wikipedia.org/wiki/Automatic_number_plate_recognition).
+#### ANPR - Automatic Number Plate Recognition 
+(see wiki https://en.wikipedia.org/wiki/Automatic_number_plate_recognition).
 
 
 #### Main steps
