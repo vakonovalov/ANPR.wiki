@@ -28,3 +28,4 @@ https://yadi.sk/d/2ouH57BHt2NM3 - Russian plates samples. Folders inside archive
 2. CropNumbers - cropped car plates. 
 3. symbols - croppes symbols from plates.
 
+https://yadi.sk/d/ec8BlO5lt2TAH
