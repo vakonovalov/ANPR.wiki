@@ -28,4 +28,4 @@ https://yadi.sk/d/2ouH57BHt2NM3 - Russian plates samples. Folders inside archive
 2. CropNumbers - cropped car plates. 
 3. symbols - croppes symbols from plates.
 
-https://yadi.sk/d/ec8BlO5lt2TAH - [OpenCV](http://opencv.org/)(v2.4.13/v3.1.0) and [Emgu CV](http://www.emgu.com/wiki/index.php/Main_Page) (v2.4.10.1940/v3.1.0.2282) assembly for project 
+https://yadi.sk/d/ec8BlO5lt2TAH - [OpenCV](http://opencv.org/)(v2.4.13 and v3.1.0) and [Emgu CV](http://www.emgu.com/wiki/index.php/Main_Page) (v2.4.10.1940 and v3.1.0.2282) assembly for project 
