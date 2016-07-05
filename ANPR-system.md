@@ -3,7 +3,7 @@
 ### ANPR - Automatic Number Plate Recognition (see wiki https://en.wikipedia.org/wiki/Automatic_number_plate_recognition).
 
 
-### Main steps
+#### Main steps
 
 1. Localization number plate.
 2. Normalization of received image.
