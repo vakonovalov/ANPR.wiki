@@ -15,6 +15,7 @@
 For detecting license number plate auto we use trained Haar-cascade (Viola–Jones object detection framework)
 
 https://en.wikipedia.org/wiki/Haar-like_features - Haar-like features
+
 https://en.wikipedia.org/wiki/Viola%E2%80%93Jones_object_detection_framework - Viola–Jones object detection framework
 
 
